@@ -1,0 +1,5 @@
+{
+  "name": "RememberMe: AI Birthday Assistant",
+  "description": "An intelligent birthday reminder application that helps you craft and send personalized greetings to your loved ones, ensuring you never miss a special day. Powered by Gemini for smart message suggestions.",
+  "requestFramePermissions": []
+}
